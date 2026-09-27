@@ -23,6 +23,8 @@ import os
 import sys
 import time
 
+import utils.transport
+import utils.session
 HORIZON = "https://horizon-testnet.stellar.org"
 FRIENDBOT = "https://friendbot.stellar.org"
 NETWORK_PASSPHRASE = "Test SDF Network ; September 2015"
